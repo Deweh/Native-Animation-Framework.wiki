@@ -69,7 +69,7 @@ The animation event to be used to stop animations playing on this race. Only nee
 **Required:** No
 
 ### graph
-The root animation graph to be used if an ESP-less animation is started on this race, starting from the Data\\Meshes folder. Only needed for races with modified behavior graphs. NAF will attempt to locate the correct graph path is omitted.\
+The root animation graph to be used if an ESP-less animation is started on this race, starting from the Data\\Meshes folder. Only needed for races with modified behavior graphs. NAF will attempt to locate the correct graph path if omitted.\
 **Defaultable:** Yes\
 **Required:** No
 
