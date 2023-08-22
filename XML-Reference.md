@@ -12,14 +12,63 @@ Once the root is determined, NAF checks all the immediate children of the root t
 
 ## XML Types
 
-* race
-* animation
-* faceAnim
-* position
-* morphSet
-* equipmentSet
-* action
-* animationGroup
-* group
-* tree
-* tag
+* [race](#race)
+* [animation](#animation)
+* [faceAnim](#faceAnim)
+* [position](#position)
+* [morphSet](#morphSet)
+* [equipmentSet](#equipmentSet)
+* [action](#action)
+* [animationGroup](#animationGroup)
+* [group](#group)
+* [tree](#tree)
+* [tag](#tag)
+
+## race
+
+It's important to note that internally, NAF does not filter for specific races. It filters for behavior graphs.
+This means if race A and race B both use the same behavior graph, you only need to make a race node for race A,
+and NAF will automatically treat race B as race A.
+Race nodes have no child nodes, and have the following possible attributes:
+
+### skeleton
+The skeleton identifier that this race will be referred to as.\
+**Defaultable:** Yes\
+**Required:** Yes
+
+### form
+The hexadecimal form ID for this race.\
+**Defaultable:** Yes\
+**Required:** Yes
+
+### source
+The source plugin for this race. i.e. Fallout4.esm\
+**Defaultable:** Yes\
+**Required:** Yes
+
+### requiresReset
+Indicates if this race's behavior graph needs to be reset between each animation. This is needed for a lot of creatures. False if omitted.\
+**Defaultable:** Yes\
+**Required:** No\
+**Limitations:** true or false
+
+### requiresForceLoop
+NOT YET IMPLEMENTED - indicates if this race's behavior graph lacks a looping animation event, and needs to be forced to loop. False if omitted.\
+**Defaultable:** Yes\
+**Required:** No\
+**Limitations:** true or false
+
+### startEvent
+The animation event to be used if an ESP-less animation is started on this race. dyn_ActivationLoop if omitted.\
+**Defaultable:** Yes\
+**Required:** No
+
+### stopEvent
+The animation event to be used to stop animations playing on this race. Only needed for races with modified behavior graphs. Nothing if omitted.\
+**Defaultable:** Yes\
+**Required:** No
+
+### graph
+The root animation graph to be used if an ESP-less animation is started on this race, starting from the Data\\Meshes folder. Only needed for races with modified behavior graphs. NAF will attempt to locate the correct graph path is omitted.\
+**Defaultable:** Yes\
+**Required:** No
