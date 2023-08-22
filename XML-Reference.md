@@ -72,3 +72,22 @@ The animation event to be used to stop animations playing on this race. Only nee
 The root animation graph to be used if an ESP-less animation is started on this race, starting from the Data\\Meshes folder. Only needed for races with modified behavior graphs. NAF will attempt to locate the correct graph path is omitted.\
 **Defaultable:** Yes\
 **Required:** No
+
+## animation
+
+Animations can contain any number of `actor` child nodes. The following attributes can be placed on each `actor` node:
+
+### file
+The path to the .hkx file to be used for the actor, starting from the Data/Meshes folder. If omitted, then the `form` and `source` attributes are required. If included, this actor's animation is considered ESP-less.\
+**Defaultable:** No\
+**Required:** No
+
+### form
+The hexadecimal form ID for the idle to be used for the actor.\
+**Defaultable:** Yes\
+**Required:** Only if `file` is omitted.
+
+### source
+The source plugin for the idle to be used for the actor. i.e. Fallout4.esm\
+**Defaultable:** Yes\
+**Required:** Only if `file` is omitted.
