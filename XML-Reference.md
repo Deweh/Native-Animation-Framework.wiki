@@ -2,7 +2,7 @@
 
 * **Defaultable:** Attributes that are defaultable can be defined in the `defaults` node at the root of an XML file. If a node in the XML file is missing the corresponding attribute, NAF will instead use the value on the `defaults` node.
 
-* **Required:** Nodes/attributes that are required must be present in the XML file in the correct structure (or present on the `defaults` node if the attribute is defaultable), or else NAF will output an error to the log and ignore that XML file.
+* **Required:** Nodes/attributes that are required must be present in the XML file in the correct structure (or present on the `defaults` node if the attribute is defaultable), or else NAF will output an error to the log and ignore the node.
 
 ## How NAF Maps XMLs
 
