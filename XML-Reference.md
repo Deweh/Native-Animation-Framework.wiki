@@ -91,3 +91,15 @@ The hexadecimal form ID for the idle to be used for the actor.\
 The source plugin for the idle to be used for the actor. i.e. Fallout4.esm\
 **Defaultable:** Yes\
 **Required:** Only if `file` is omitted.
+
+### faceAnim
+The ID of the face animation to play on this actor, as defined in a _project file made by the in-game creator.\
+**Defaultable:** Yes\
+**Required:** No.
+
+### loopFaceAnim
+Whether or not to loop the face animation to be played on this actor. If false and the havok animation playing on\
+this actor is longer than the face animation, the face animation will pause on its last frame. False by default.\
+**Defaultable:** Yes\
+**Required:** No.\
+**Limitations:** true or false
