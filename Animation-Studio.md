@@ -30,4 +30,4 @@ Up Arrow - Rotate Camera Up\
 Left Arrow - Rotate Camera Left\
 Down Arrow - Rotate Camera Down\
 Right Arrow - Rotate Camera Right\
-Alt + Move Camera - Horizontally Track the Selected Node\
+Alt + Move Camera - Horizontally Track the Selected Node
