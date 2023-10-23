@@ -16,8 +16,8 @@ T - Change Gizmo to Move Mode\
 Click Keyframe - Select Keyframe (The currently selected keyframe will have a cross through it.)\
 Hold & Drag Keyframe - Move Keyframe\
 Ctrl + C - Copy Selected Keyframe (Copy is created one frame to the right. If the frame to the right is taken, the copy won't happen.)\
-Delete - Delete Selected Keyframe
-Ctrl + Z - Undo Edit
+Delete - Delete Selected Keyframe\
+Ctrl + Z - Undo Edit\
 Ctrl + Y - Redo Edit
 
 W - Move Camera Forward\
