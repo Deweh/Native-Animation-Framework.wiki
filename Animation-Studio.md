@@ -7,7 +7,7 @@ The NAF Animation Studio is a powerful tool for creating animations right inside
 Once you move or rotate a bone, you'll notice a keyframe pop up on the timeline. The timeline shows keyframes only for the currently selected bone. With more than one keyframe on a timeline, the animation system will smoothly blend between them. Keep in mind that keyframes control both position & rotation, even if you only change one of the two. This may be changed in the future to allow more flexibility.
 
 ## IK Nodes
-Last but not least, you might notice some nodes look a bit different than others, these are special IK nodes. Nodes with a line through them are IK Poles, which control the orientation of the midpoint (elbows/knees). Whereas nodes that look like a spider are IK Effectors, which control the target position & rotation of the IK chain.
+Last but not least, you might notice some nodes look a bit different than others, these are special IK nodes. IK stands for Inverse Kinematics, which allows you to directly change the position of the hands/feet, and IK will calculate the corresponding rotation of the arms and legs. Nodes with a line through them are IK Poles, which control the orientation of the midpoint (elbows/knees). Whereas nodes that look like a spider are IK Effectors, which control the target position & rotation of the IK chain.
 
 # Keybinds
 
