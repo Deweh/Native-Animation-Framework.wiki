@@ -6,8 +6,11 @@ The NAF Animation Studio is a powerful tool for creating animations right inside
 ## The Timeline
 Once you move or rotate a bone, you'll notice a keyframe pop up on the timeline. The timeline shows keyframes only for the currently selected bone. With more than one keyframe on a timeline, the animation system will smoothly blend between them. Keep in mind that keyframes control both position & rotation, even if you only change one of the two. This may be changed in the future to allow more flexibility.
 
+## Options Menu
+While in the Animation Studio, opening the NAF Menu (via your configured hotkey or with the `cgf "NAF.ToggleMenu"` console command) will bring up the options menu. Here, all animatable nodes will be listed and can be toggled between visible/invisible. Choosing `[Manage IK Chains]` at the top will list all available IK Chains which can be toggled between enabled/disabled. By default, all IK Chains will start off as disabled. To the left of the menu are two options - `Save Changes` and `Bake Animation`. `Save Changes` will save the project to the Data/NAF folder. `Bake Animation` will save a shareable version of the animation to the Data/NAF folder.
+
 ## IK Nodes
-Last but not least, you might notice some nodes look a bit different than others, these are special IK nodes. IK stands for Inverse Kinematics, which allows you to directly change the position of the hands/feet, and IK will calculate the corresponding rotation of the arms and legs. Nodes with a line through them are IK Poles, which control the orientation of the midpoint (elbows/knees). Whereas nodes that look like a spider are IK Effectors, which control the target position & rotation of the IK chain.
+You might notice some nodes look a bit different than others, these are special IK nodes. IK stands for Inverse Kinematics, which allows you to directly change the position of the hands/feet, and IK will calculate the corresponding rotation of the arms and legs. Nodes with a line through them are IK Poles, which control the orientation of the midpoint (elbows/knees). Whereas nodes that look like a spider are IK Effectors, which control the target position & rotation of the IK chain.
 
 # Keybinds
 
