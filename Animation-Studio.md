@@ -16,23 +16,27 @@ You might notice some nodes look a bit different than others, these are special 
 
 # Keybinds
 
-R - Change Gizmo to Rotate Mode\
-T - Change Gizmo to Move Mode\
-Click Keyframe - Select Keyframe (The currently selected keyframe will have a cross through it.)\
-Hold & Drag Keyframe - Move Keyframe\
-Ctrl + C - Copy Selected Keyframe (Copy is created one frame to the right. If the frame to the right is taken, the copy won't happen.)\
-Delete - Delete Selected Keyframe\
-Ctrl + Z - Undo Edit\
-Ctrl + Y - Redo Edit
+`R` - Change Gizmo to Rotate Mode\
+`T` - Change Gizmo to Move Mode\
+`Click Keyframe` - Select Keyframe (The currently selected keyframe will have a cross through it.)\
+`Hold & Drag Keyframe` - Move Keyframe\
+`Ctrl + C` - Copy Selected Keyframe (Copy is created one frame to the right. If the frame to the right is taken, the copy won't happen.)\
+`Delete` - Delete Selected Keyframe\
+`Ctrl + Z` - Undo Edit\
+`Ctrl + Y` - Redo Edit
 
-W - Move Camera Forward\
-A - Move Camera Left\
-S - Move Camera Backward\
-D - Move Camera Right\
-Q - Move Camera Up\
-E - Move Camera Down\
-Up Arrow - Rotate Camera Up\
-Left Arrow - Rotate Camera Left\
-Down Arrow - Rotate Camera Down\
-Right Arrow - Rotate Camera Right\
-Alt + Move Camera - Horizontally Track the Selected Node
+`W` - Move Camera Forward\
+`A` - Move Camera Left\
+`S` - Move Camera Backward\
+`D` - Move Camera Right\
+`Q` - Move Camera Up\
+`E` - Move Camera Down\
+`Up Arrow` - Rotate Camera Up\
+`Left Arrow` - Rotate Camera Left\
+`Down Arrow` - Rotate Camera Down\
+`Right Arrow` - Rotate Camera Right\
+`Alt + Move Camera` - Horizontally Track the Selected Node
+
+**Coming in v0.8.10:**\
+`Ctrl + [` - Make Nodes 5% Smaller\
+`Ctrl + ]` - Make Nodes 5% Larger
