@@ -1,4 +1,3 @@
-# NANIM Spec
 ## Foreword
 This article is meant primarily for power users that want to directly manipulate NANIM data. For information on using in-game tools to create NANIM files, take a look at [Animation Studio](https://github.com/Deweh/Native-Animation-Framework/wiki/Animation-Studio).\
 \
