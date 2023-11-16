@@ -15,4 +15,4 @@ The spec is mostly self-explanatory when viewing it in JSON form. However, anima
 #5 - W component of the bone's local quaternion rotation.\
 #6 - X component of the bone's local quaternion rotation.\
 #7 - Y component of the bone's local quaternion rotation.\
-#8 - Z component of the bone's local quaternion rotation.\
+#8 - Z component of the bone's local quaternion rotation.
