@@ -15,3 +15,6 @@ The spec is mostly self-explanatory when viewing it in JSON form. However, anima
 #6 - X component of the bone's local quaternion rotation.\
 #7 - Y component of the bone's local quaternion rotation.\
 #8 - Z component of the bone's local quaternion rotation.
+
+## Semantics
+The NANIM extension stands for **N**ode **Anim**ation. The goal of the NANIM format is to provide a means of storing animation data & other associated data in a package which is easy to save, load & edit, whilst also being quick to parse for real-time animation loading. If you have any suggestions for how the NANIM format could better accomplish this goal, feel free to create a new issue with the "enhancement" tag.
