@@ -18,3 +18,15 @@ The spec is mostly self-explanatory when viewing it in JSON form. However, anima
 
 ## Semantics
 The NANIM extension stands for **N**ode **Anim**ation. The goal of the NANIM format is to provide a means of storing animation data & other associated data in a package which is easy to save, load & edit, whilst also being quick to parse for real-time animation loading. If you have any suggestions for how the NANIM format could better accomplish this goal, feel free to create a new issue with the "enhancement" tag.
+
+## Version History
+### v1
+- Initial specification.
+
+### v2
+- Changed compression format from gzip to zip.
+- Split animation data & character data into separate files.
+- Removed "position" and "rotation" keys from animation data and replaced with a fixed-index array.
+
+### v3
+- Minor version change to denote internal NAF metadata changes. Format unchanged.
